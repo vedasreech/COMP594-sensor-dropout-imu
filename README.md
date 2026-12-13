@@ -2,7 +2,7 @@
 
 Code for the COMP 594 (Penn State Harrisburg, Fall 2026) paper by Veda Sree Chalasani and Sayed Mohsin Reza.
 
-The notebook `COMP594_sensor_dropout.ipynb` reproduces every step and every reported value of the paper, from the raw dataset files to the tables and figures. It is saved with its outputs.
+The notebook `COMP 594 veda code final RUN_OUTPUT.ipynb` reproduces every step and every reported value of the paper, from the raw dataset files to the tables and figures. It is saved with its outputs.
 
 ## Data
 
